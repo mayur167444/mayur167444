@@ -1,24 +1,86 @@
-# 💫 About Me:
-🔭 I’m currently working on MEMORA, an AI-powered cognitive platform for dementia patients, and optimizing Kali Linux VMs.   <br>👯 I’m looking to collaborate on practical cybersecurity projects and open-source network defense tools.  <br>🤝 I’m looking for help with landing a cybersecurity internship to apply my cryptography and network security skills.   <br>🌱 I’m currently learning Networking Basics via the Cisco Networking Academy.   <br>💬 Ask me about Python, Wireshark, Snort, Linux, or bodybuilding supplements and routines.   <br>⚡ Fun fact I balance analyzing event logs with playing BGMI on my iPad and watching Death Note.
+# Hey, I'm Mayur 👋
 
+### Cybersecurity Enthusiast | Python Developer | Security & ML Projects
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mayur-dot) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@dreamfun18) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mayurdeveeduttam@gmail.com) 
+I enjoy building practical tools that make systems easier to understand, monitor, and defend. My main interests are **defensive cybersecurity, threat detection, network security, cryptography, and security automation**.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=Codeberg&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=for-the-badge&logo=zigbee&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mayur167444&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=mayur167444&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mayur167444&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mayur167444&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I learn by building: from command-line security utilities to full-stack monitoring dashboards and machine-learning experiments.
 
 ---
-[![](https://komarev.com/ghpvc/?username=mayur167444&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛡️ Featured Projects
+
+| Project | What it does |
+|---|---|
+| [**mayur.sus**](https://github.com/mayur167444/mayur.sus) | A hands-on SOC lab that brings together security-event ingestion, alerting, incident investigation, endpoint visibility, network monitoring, YARA, ClamAV, osquery, Suricata, Snort and Cowrie. |
+| [**url-phish-stacking**](https://github.com/mayur167444/url-phish-stacking) | A phishing-URL detection project using a stacking ensemble, FastAPI, SQLite and a React dashboard. |
+| [**CyberSec-Toolkit**](https://github.com/mayur167444/CyberSec-Toolkit) | An offline-first Python CLI with password analysis, hash tools, URL analysis, IP lookup, file-integrity checks and an authorization-gated port scanner. |
+| [**authlog-sentinel**](https://github.com/mayur167444/authlog-sentinel) | Detects SSH brute-force patterns, username enumeration and suspicious login activity from Linux authentication logs. |
+| [**crypto-toolkit**](https://github.com/mayur167444/crypto-toolkit) | Command-line utilities for SHA hashing, PBKDF2 key derivation, HMAC and file-integrity verification. |
+| [**Phishing-URL-Detection**](https://github.com/mayur167444/Phishing-URL-Detection) | A Random Forest-based machine-learning experiment for classifying potentially phishing and legitimate URLs. |
+| [**SIH-2026**](https://github.com/mayur167444/SIH-2026) | A collaborative project exploring AI-powered cognitive games and memory assistance. |
+| [**Bharat Water Watch**](https://github.com/mayur167444/bharat-water-watch) | A web-based water-safety monitoring concept with dashboards for water levels, quality indicators and emergency alerts. |
+
+---
+
+## 🎯 Interests
+
+- Blue Team security, SOC workflows and security monitoring
+- Threat detection, log analysis and incident investigation
+- Network security and traffic analysis
+- Phishing detection and applied machine learning
+- Cryptography, hashing and file integrity
+- Python-based security tooling and automation
+
+## 🧰 Technologies
+
+**Languages & development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Security & data**
+
+![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge)
+![Snort](https://img.shields.io/badge/Snort-EE0000?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![YARA](https://img.shields.io/badge/YARA-333333?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Frameworks & tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 🌱 Currently Exploring
+
+- SOC operations and detection engineering
+- Network protocols and defensive monitoring
+- Improving phishing detection and model evaluation
+- Building reliable, testable security applications
+
+## 🤝 Collaboration
+
+I'm interested in collaborating on open-source cybersecurity tools, defensive security projects, network monitoring, Python automation and practical security research.
+
+## 🌐 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mayur-dot)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@dreamfun18)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayurdeveeduttam@gmail.com)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mayur167444&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mayur167444&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+*Build. Detect. Learn. Repeat. 🛡️*
