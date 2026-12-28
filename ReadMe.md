@@ -8,21 +8,6 @@ I learn by building: from command-line security utilities to full-stack monitori
 
 ---
 
-## 🛡️ Featured Projects
-
-| Project | What it does |
-|---|---|
-| [**mayur.sus**](https://github.com/mayur167444/mayur.sus) | A hands-on SOC lab that brings together security-event ingestion, alerting, incident investigation, endpoint visibility, network monitoring, YARA, ClamAV, osquery, Suricata, Snort and Cowrie. |
-| [**url-phish-stacking**](https://github.com/mayur167444/url-phish-stacking) | A phishing-URL detection project using a stacking ensemble, FastAPI, SQLite and a React dashboard. |
-| [**CyberSec-Toolkit**](https://github.com/mayur167444/CyberSec-Toolkit) | An offline-first Python CLI with password analysis, hash tools, URL analysis, IP lookup, file-integrity checks and an authorization-gated port scanner. |
-| [**authlog-sentinel**](https://github.com/mayur167444/authlog-sentinel) | Detects SSH brute-force patterns, username enumeration and suspicious login activity from Linux authentication logs. |
-| [**crypto-toolkit**](https://github.com/mayur167444/crypto-toolkit) | Command-line utilities for SHA hashing, PBKDF2 key derivation, HMAC and file-integrity verification. |
-| [**Phishing-URL-Detection**](https://github.com/mayur167444/Phishing-URL-Detection) | A Random Forest-based machine-learning experiment for classifying potentially phishing and legitimate URLs. |
-| [**SIH-2026**](https://github.com/mayur167444/SIH-2026) | A collaborative project exploring AI-powered cognitive games and memory assistance. |
-| [**Bharat Water Watch**](https://github.com/mayur167444/bharat-water-watch) | A web-based water-safety monitoring concept with dashboards for water levels, quality indicators and emergency alerts. |
-
----
-
 ## 🎯 Interests
 
 - Blue Team security, SOC workflows and security monitoring
